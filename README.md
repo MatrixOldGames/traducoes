@@ -14,9 +14,10 @@ Site do projeto: **https://www.matrixoldgames.com.br**
 | Sega Dreamcast | [Shenmue](sega-dreamcast/shenmue-1/) | Discos 1, 2 e 3 | 1.5 | Lançado | [Baixar a v1.5](../../releases/tag/shenmue1_v1.5) |
 | Sega Dreamcast | [Shenmue II](sega-dreamcast/shenmue-2/) | Discos 1, 2, 3 e 4 | 1.3 | Lançado | [Baixar a v1.3](../../releases/tag/shenmue2_v1.3) |
 | Sega Dreamcast | [Phantasy Star Online Ver.2](sega-dreamcast/pso-ver2/) | GD-ROM | 1.0 | Lançado | [Baixar a v1.0](../../releases/tag/pso2_v1.0) |
-| Sega Dreamcast | Grandia II (US v1.001) | GD-ROM | — | Em produção | — |
+| Sega Dreamcast | [Grandia II](sega-dreamcast/grandia-2/) · **dublado** | GD-ROM | 1.0 | Lançado | [Baixar a v1.0](../../releases/tag/grandia2_v1.0) |
+| Sega Dreamcast | Skies of Arcadia (US v1.002) | Discos 1 e 2 | — | Em produção | — |
 
-**Shenmue e Shenmue II estão 100% traduzidos.** O Shenmue Passport (4º disco do Shenmue, extras online) não faz parte da tradução.
+**Shenmue, Shenmue II, Phantasy Star Online Ver.2 e Grandia II estão 100% traduzidos.** O Grandia II é a primeira tradução com dublagem completa em português. O Shenmue Passport (4º disco do Shenmue, extras online) não faz parte da tradução.
 
 Prefere não instalar nada? Aplique a tradução direto no navegador pelo [patcher online](https://www.matrixoldgames.com.br/patcher.html).
 

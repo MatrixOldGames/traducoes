@@ -1,0 +1,93 @@
+=====================================================================
+  GRANDIA II - TRADUÇÃO E DUBLAGEM PARA PORTUGUÊS DO BRASIL
+  Versão 1.0 - Novembro de 2026
+  Tradução: MatrixHK - Matrix Old Games
+=====================================================================
+
+Grandia II nunca teve uma versão em português. Agora o jogo inteiro
+pode ser lido E OUVIDO no nosso idioma: é a primeira tradução da
+Matrix Old Games com dublagem completa em PT-BR.
+
+
+O QUE ESTÁ TRADUZIDO
+- Todas as falas da história, NPCs, lojas, placas e nomes de lugares
+- Tela de título, menus de campo, status, equipamentos, táticas,
+  opções, salvar/carregar e mensagens do VMU
+- Itens, equipamentos, golpes, magias, habilidades e suas descrições
+- Batalha: comandos, barra de IP (ESPERA / AÇÃO), resultados,
+  tutorial e nomes dos inimigos e dos ataques
+- Imagens com texto: mapa-múndi, minigames (nozes e queda de braço),
+  "Um... ano depois", "Fim", "Carregando...", créditos da abertura
+- Acentuação completa e capa do disco para o GDEMU
+- Tela do VMU com o selo PT-BR
+
+
+O QUE ESTÁ DUBLADO
+- Todas as cenas faladas da história
+- Falas de batalha, vitória e fuga de todos os personagens jogáveis,
+  do Melfice e do Zera
+- Gritos dos golpes especiais e reações em batalha
+- Vídeos em CG com fala (CG03, CG08, CG09, CG10, CG12 e CG13)
+- As legendas acompanham o texto dublado
+
+
+WIDESCREEN 16:9
+- Logos, tela de título, transições e telas pretas preenchem a tela
+  toda em 16:9.
+- No Flycast, ative a opção Widescreen do emulador. No Dreamcast o
+  jogo continua em 4:3 normalmente.
+
+
+O QUE VOCÊ PRECISA
+1. Imagem ORIGINAL e sem modificações do Grandia II, versão
+   americana (US), v1.001, em formato GDI ou CUE/BIN (Redump).
+   Este patch NÃO contém o jogo. Use a sua própria cópia.
+2. O programa Universal Dreamcast Patcher (gratuito).
+   https://github.com/DerekPascarella/UniversalDreamcastPatcher
+   Ou
+   https://consolemods.org/wiki/Dreamcast:Applying_ROM_Patches
+
+
+COMO APLICAR
+1. Abra o Universal Dreamcast Patcher.
+2. Em "Source Disc Image", escolha o arquivo .gdi (ou .cue) ORIGINAL
+   do Grandia II (US).
+3. Em "Patch File", escolha: GRANDIA2_PTBR_1.0.dcp
+4. Clique em "Apply Patch".
+5. A imagem traduzida será criada na pasta de saída do programa.
+
+Funciona em: Dreamcast com GDEMU / MODE / USB-GDROM, e em emuladores
+(Flycast, Redream etc.).
+
+
+OBSERVAÇÕES
+- Use sempre a imagem ORIGINAL. Aplicar sobre uma imagem já
+  modificada pode dar erro ou travar o jogo.
+- Nomes próprios ficaram em inglês, como no original (Ryudo, Elena,
+  Millenia, Granas, Valmar, Geohound, Granacliffs, Skyway...).
+  Lugares, itens, golpes e magias foram traduzidos.
+- Algumas siglas de status ficaram em inglês (HP, MP, SP, ATK, DEF,
+  MOV...), assim como o COM da barra de IP.
+- A canção da Elena, os rosnados de monstros, os sons sem idioma e o
+  vídeo CG04 (só gritos) mantêm o áudio original.
+- Os créditos finais do jogo ficam em inglês.
+- Widescreen: numa cena do começo do jogo, o céu pintado de fundo é
+  uma imagem 4:3. Em 16:9 as laterais repetem a própria pintura.
+- A tela "Produced by or under license from SEGA" é do console e fica
+  em inglês em todas as versões oficiais.
+
+
+Encontrou algum erro de texto ou de áudio? Anote o local/personagem
+e, se possível, tire um print da tela e envie para MatrixHK:
+  E-mail:    matrixoldgames@gmail.com
+  Site:      matrixoldgames.com.br
+  Instagram: instagram.com/MatrixOldGames
+
+Gostou do trabalho? A tradução é gratuita. Se quiser apoiar o projeto:
+  Pix:     matrixoldgames@gmail.com (Leandro de Almeida Alonso Garcia)
+  itch.io: https://matrixoldgames.itch.io
+
+Grandia é marca registrada da GungHo Online Entertainment / Game Arts.
+Esta é uma tradução de fãs, sem fins lucrativos e sem vínculo com a
+Game Arts, a GungHo, a Ubisoft ou a SEGA. As vozes em português foram
+criadas para este projeto. Não distribua o jogo, apenas o patch.
