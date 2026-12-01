@@ -1,12 +1,25 @@
 =====================================================================
   GRANDIA II - TRADUÇÃO E DUBLAGEM PARA PORTUGUÊS DO BRASIL
-  Versão 1.0 - Novembro de 2026
+  Versão 1.1D (DUBLADA) - Dezembro de 2026
   Tradução: MatrixHK - Matrix Old Games
 =====================================================================
 
 Grandia II nunca teve uma versão em português. Agora o jogo inteiro
 pode ser lido E OUVIDO no nosso idioma: é a primeira tradução da
 Matrix Old Games com dublagem completa em PT-BR.
+
+DUAS VERSÕES: ESCOLHA A SUA
+- 1.1D (DUBLADA): textos em português e vozes em português. É a
+  versão recomendada.
+- 1.1L (LEGENDADA): textos em português com as vozes originais em
+  inglês. Os vídeos em CG com fala ganharam legendas em português.
+As duas têm a mesma tradução de textos, imagens e o widescreen. A
+versão aparece no canto da tela de título (Ver. 1.1D ou Ver. 1.1L).
+
+NOVIDADES DA VERSÃO 1.1
+- Nova versão legendada (1.1L) para quem prefere as vozes originais.
+- Correção: a fala "É bom ter trabalho, né?", no começo do jogo, agora
+  é dita pelo Ryudo (antes saía com a voz do Skye).
 
 
 O QUE ESTÁ TRADUZIDO
@@ -52,7 +65,7 @@ COMO APLICAR
 1. Abra o Universal Dreamcast Patcher.
 2. Em "Source Disc Image", escolha o arquivo .gdi (ou .cue) ORIGINAL
    do Grandia II (US).
-3. Em "Patch File", escolha: GRANDIA2_PTBR_1.0.dcp
+3. Em "Patch File", escolha: GRANDIA2_PTBR_1.1D.dcp
 4. Clique em "Apply Patch".
 5. A imagem traduzida será criada na pasta de saída do programa.
 
@@ -62,7 +75,8 @@ Funciona em: Dreamcast com GDEMU / MODE / USB-GDROM, e em emuladores
 
 OBSERVAÇÕES
 - Use sempre a imagem ORIGINAL. Aplicar sobre uma imagem já
-  modificada pode dar erro ou travar o jogo.
+  modificada (inclusive com a outra versão deste patch) pode dar erro
+  ou travar o jogo.
 - Nomes próprios ficaram em inglês, como no original (Ryudo, Elena,
   Millenia, Granas, Valmar, Geohound, Granacliffs, Skyway...).
   Lugares, itens, golpes e magias foram traduzidos.
@@ -90,4 +104,5 @@ Gostou do trabalho? A tradução é gratuita. Se quiser apoiar o projeto:
 Grandia é marca registrada da GungHo Online Entertainment / Game Arts.
 Esta é uma tradução de fãs, sem fins lucrativos e sem vínculo com a
 Game Arts, a GungHo, a Ubisoft ou a SEGA. As vozes em português foram
-criadas para este projeto. Não distribua o jogo, apenas o patch.
+criadas para este projeto. Não distribua o jogo,
+apenas o patch.

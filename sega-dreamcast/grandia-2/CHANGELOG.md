@@ -2,6 +2,15 @@
 
 Tradução e dublagem: **MatrixHK** · Base: Grandia II USA v1.001 (GDI ou CUE/BIN, Redump)
 
+## v1.1D (dublada) e v1.1L (legendada)
+
+- **Nova versão legendada (1.1L):** todo o texto em português, com as vozes originais em inglês. Os 6 vídeos em CG com fala (CG03, CG08, CG09, CG10, CG12 e CG13) ganharam legendas em português
+- A versão dublada passa a se chamar **1.1D**. As duas têm a mesma tradução de textos, imagens e o widescreen
+- Correção na dublada: a fala "É bom ter trabalho, né?", no começo do jogo, agora é dita pelo Ryudo (antes saía com a voz do Skye)
+- A versão aparece no canto da tela de título (Ver. 1.1D ou Ver. 1.1L)
+
+**Atualizando da 1.0:** aplique o patch 1.1D ou 1.1L sobre a imagem ORIGINAL, não sobre a imagem já traduzida.
+
 ## v1.0
 
 - Primeira versão: todas as falas da história, NPCs, lojas, placas e nomes de lugares em português
