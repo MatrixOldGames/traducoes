@@ -1,0 +1,120 @@
+=====================================================
+     SKIES OF ARCADIA (DISCO 1) - TRADUÇÃO PT-BR
+              COM DUBLAGEM EM PORTUGUÊS
+              VERSÃO 1.0D (DUBLADA)
+               Tradução: MatrixHK
+=====================================================
+
+O QUE ESTÁ TRADUZIDO
+- História completa do Disco 1: todas as falas das cenas, dos
+  personagens, moradores, lojas, guildas e tavernas
+- Menus: itens, magias, golpes especiais, equipamento, diário,
+  tripulação, navio, opções, salvar/carregar e cartão de memória (VMU)
+- Itens: nomes e descrições de armas, armaduras, acessórios, itens,
+  itens-chave e peças de navio
+- Magias, golpes especiais e suas descrições
+- Descobertas: nomes, descrições e dicas
+- Mensagens de batalha e de batalha naval, títulos do Vyse e nomes
+  dos lugares
+- Telas com texto desenhado: tela de título, aviso de saúde, texto da
+  abertura, comandos de batalha, status, tela de resultado
+  ("SUBIU NÍVEL!"), "FIM DE JOGO", regiões do mapa-múndi, nomes dos
+  inimigos na batalha, plaquinhas dos navios inimigos e cartões de
+  apresentação dos almirantes e dos navios
+- Área online do jogo (Internet Viewer)
+- VMU com o selo "PT-BR" no ícone e na tela do controle durante o jogo
+- Acentuação completa (á, é, ç, ã, õ etc.)
+- Capa do disco para o GDEMU
+
+
+VERSÕES
+Esta tradução tem duas versões, com os mesmos textos e imagens:
+- 1.0D (dublada): vozes em português. É esta.
+- 1.0L (legendada): áudio original em inglês.
+O número da versão aparece na tela de título.
+
+
+DUBLAGEM EM PORTUGUÊS
+O Disco 1 está dublado. São 166 falas e 32 personagens com voz em
+português:
+- Vozes de batalha de Vyse, Aika, Fina, Drachma, Enrique e Gilder
+- Golpes especiais e o golpe em grupo
+- Batalhas de navio
+- Falas das cenas da história
+- Chefes (Ramirez, Galcian, Vigoro, Jao e Gordo)
+- Tripulação no golpe "Blue Rogues"
+As vozes foram geradas com inteligência artificial (ElevenLabs) e
+ajustadas uma a uma para o tempo, o volume e o tom das originais.
+Músicas e efeitos sonoros continuam os originais.
+
+
+SUPORTE A WIDESCREEN (16:9)
+O jogo roda em 16:9 com a opção de widescreen do emulador (no
+Flycast, "Widescreen" e "Widescreen Game Cheats") ou com um código de
+widescreen. Na versão original, vários efeitos ficavam presos na área
+4:3 do centro. Nesta tradução, eles ocupam a tela inteira:
+- Escurecimentos e clarões das cenas, transições e explosões
+- Fundo da tela de título e texto da abertura
+- Tela de resultado da batalha, menu do acampamento e tela de salvar
+Em 4:3 o jogo continua igual ao original.
+
+
+CORREÇÕES PARA O CONSOLE
+- Cabo RGB/SCART: o jogo passa a usar o sinal de TV (15 kHz), que
+  funciona em TV de tubo via SCART.
+- GDEMU: corrigido o travamento na abertura que acontecia em algumas
+  versões do GDEMU (o jogo agora lê o disco como se fosse um leitor de
+  8x).
+
+
+O QUE VOCÊ PRECISA
+1. Imagem ORIGINAL e sem modificações do Disco 1 de Skies of Arcadia,
+   versão americana (USA, v1.002), em formato GDI ou CUE/BIN
+   (Redump). Este patch NÃO contém o jogo. Use a sua própria cópia.
+2. O programa Universal Dreamcast Patcher (gratuito).
+   https://consolemods.org/wiki/Dreamcast:Applying_ROM_Patches
+   Ou
+   https://github.com/DerekPascarella/UniversalDreamcastPatcher
+
+COMO APLICAR
+1. Abra o Universal Dreamcast Patcher.
+2. Em "Source Disc Image", escolha o arquivo .gdi (ou .cue) do
+   Disco 1 de Skies of Arcadia ORIGINAL.
+3. Em "Patch File", escolha: Skies_of_Arcadia_Disco1_PTBR_1.0D.dcp
+4. Clique em "Apply Patch".
+5. A imagem traduzida será criada na pasta de saída do programa.
+
+Funciona em: Dreamcast com GDEMU / MODE / USB-GDROM, e em emuladores
+(Flycast, Redream etc.).
+
+
+DISCO 2
+- O Disco 2 terá o seu próprio patch, que será lançado em breve.
+
+
+OBSERVAÇÕES
+- Use sempre a imagem ORIGINAL. Aplicar sobre uma imagem já
+  modificada pode dar erro ou travar o jogo.
+- Ficaram como no original, por serem nomes próprios do jogo:
+  personagens, navios, Blue Rogues, Valua, Nasr, Cupil, Pinta's Quest,
+  nomes de criaturas, magias (Pyri, Sacri, Crystali etc.) e as
+  siglas HP, MP, SP e Lv.
+- As anotações nas ilustrações das Descobertas estão na escrita
+  inventada do jogo e não foram traduzidas.
+- No golpe "Blue Rogues", o "kaifuku mashin" do Hans continua em
+  japonês, como no original.
+
+
+Encontrou algum erro de texto ou de áudio? Anote o local/personagem e,
+se possível, tire um print da tela e envie para MatrixHK:
+  E-mail:    matrixoldgames@gmail.com
+  Site:      matrixoldgames.com.br
+  Instagram: instagram.com/MatrixOldGames
+
+Gostou do trabalho? A tradução é gratuita. Se quiser apoiar o projeto:
+  Pix:     matrixoldgames@gmail.com (Leandro de Almeida Alonso Garcia)
+  itch.io: https://matrixoldgames.itch.io
+
+Skies of Arcadia é marca registrada da SEGA. Esta é uma tradução de
+fãs, sem fins lucrativos e sem vínculo com a SEGA. Não distribua o jogo,
+apenas o patch.
