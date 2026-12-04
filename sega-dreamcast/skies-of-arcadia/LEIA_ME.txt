@@ -1,12 +1,24 @@
 =====================================================
-     SKIES OF ARCADIA (DISCO 1) - TRADUÇÃO PT-BR
+   SKIES OF ARCADIA (DISCOS 1 E 2) - TRADUÇÃO PT-BR
               COM DUBLAGEM EM PORTUGUÊS
-              VERSÃO 1.0D (DUBLADA)
+              VERSÃO 1.1D (DUBLADA)
                Tradução: MatrixHK
 =====================================================
 
+NOVIDADES DA VERSÃO 1.1
+- Disco 2 traduzido e dublado: toda a história até o final, os
+  créditos finais e o epílogo ilustrado.
+- Bússola com Oeste e Leste: "O" e "L" no lugar de "W" e "E", nos
+  dois discos.
+- Disco 1:
+  - Nova voz do Ilchymis.
+  - "Não!" do Alfonso refeito com a voz certa do personagem.
+  - Sincronia corrigida em 9 falas de chefes (o áudio saía um pouco
+    adiantado).
+
+
 O QUE ESTÁ TRADUZIDO
-- História completa do Disco 1: todas as falas das cenas, dos
+- História completa dos dois discos: todas as falas das cenas, dos
   personagens, moradores, lojas, guildas e tavernas
 - Menus: itens, magias, golpes especiais, equipamento, diário,
   tripulação, navio, opções, salvar/carregar e cartão de memória (VMU)
@@ -18,25 +30,26 @@ O QUE ESTÁ TRADUZIDO
   dos lugares
 - Telas com texto desenhado: tela de título, aviso de saúde, texto da
   abertura, comandos de batalha, status, tela de resultado
-  ("SUBIU NÍVEL!"), "FIM DE JOGO", regiões do mapa-múndi, nomes dos
-  inimigos na batalha, plaquinhas dos navios inimigos e cartões de
-  apresentação dos almirantes e dos navios
+  ("SUBIU NÍVEL!"), "FIM DE JOGO", regiões do mapa-múndi, bússola,
+  nomes dos inimigos na batalha, plaquinhas dos navios inimigos e
+  cartões de apresentação dos almirantes e dos navios
+- Créditos finais e as páginas ilustradas do epílogo (Disco 2)
 - Área online do jogo (Internet Viewer)
 - VMU com o selo "PT-BR" no ícone e na tela do controle durante o jogo
 - Acentuação completa (á, é, ç, ã, õ etc.)
-- Capa do disco para o GDEMU
+- Capa dos dois discos para o GDEMU
 
 
 VERSÕES
 Esta tradução tem duas versões, com os mesmos textos e imagens:
-- 1.0D (dublada): vozes em português. É esta.
-- 1.0L (legendada): áudio original em inglês.
+- 1.1D (dublada): vozes em português. É esta.
+- 1.1L (legendada): áudio original em inglês.
 O número da versão aparece na tela de título.
 
 
 DUBLAGEM EM PORTUGUÊS
-O Disco 1 está dublado. São 166 falas e 32 personagens com voz em
-português:
+Os dois discos estão dublados. São 192 falas e 34 personagens com voz
+em português:
 - Vozes de batalha de Vyse, Aika, Fina, Drachma, Enrique e Gilder
 - Golpes especiais e o golpe em grupo
 - Batalhas de navio
@@ -64,12 +77,13 @@ CORREÇÕES PARA O CONSOLE
   funciona em TV de tubo via SCART.
 - GDEMU: corrigido o travamento na abertura que acontecia em algumas
   versões do GDEMU (o jogo agora lê o disco como se fosse um leitor de
-  8x).
+  8x). Agradecimento a Nah Aziz (Naziel), criador da correção original
+  que usamos como base.
 
 
 O QUE VOCÊ PRECISA
-1. Imagem ORIGINAL e sem modificações do Disco 1 de Skies of Arcadia,
-   versão americana (USA, v1.002), em formato GDI ou CUE/BIN
+1. Imagens ORIGINAIS e sem modificações dos Discos 1 e 2 de Skies of
+   Arcadia, versão americana (USA, v1.002), em formato GDI ou CUE/BIN
    (Redump). Este patch NÃO contém o jogo. Use a sua própria cópia.
 2. O programa Universal Dreamcast Patcher (gratuito).
    https://consolemods.org/wiki/Dreamcast:Applying_ROM_Patches
@@ -77,19 +91,19 @@ O QUE VOCÊ PRECISA
    https://github.com/DerekPascarella/UniversalDreamcastPatcher
 
 COMO APLICAR
+Cada disco tem o seu patch:
+- Disco 1: Skies_of_Arcadia_Disco1_PTBR_1.1D.dcp
+- Disco 2: Skies_of_Arcadia_Disco2_PTBR_1.1D.dcp
 1. Abra o Universal Dreamcast Patcher.
-2. Em "Source Disc Image", escolha o arquivo .gdi (ou .cue) do
-   Disco 1 de Skies of Arcadia ORIGINAL.
-3. Em "Patch File", escolha: Skies_of_Arcadia_Disco1_PTBR_1.0D.dcp
+2. Em "Source Disc Image", escolha o arquivo .gdi (ou .cue) do disco
+   ORIGINAL correspondente.
+3. Em "Patch File", escolha o patch desse disco.
 4. Clique em "Apply Patch".
 5. A imagem traduzida será criada na pasta de saída do programa.
+Repita os passos para o outro disco.
 
 Funciona em: Dreamcast com GDEMU / MODE / USB-GDROM, e em emuladores
 (Flycast, Redream etc.).
-
-
-DISCO 2
-- O Disco 2 terá o seu próprio patch, que será lançado em breve.
 
 
 OBSERVAÇÕES
@@ -101,8 +115,6 @@ OBSERVAÇÕES
   siglas HP, MP, SP e Lv.
 - As anotações nas ilustrações das Descobertas estão na escrita
   inventada do jogo e não foram traduzidas.
-- No golpe "Blue Rogues", o "kaifuku mashin" do Hans continua em
-  japonês, como no original.
 
 
 Encontrou algum erro de texto ou de áudio? Anote o local/personagem e,
